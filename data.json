@@ -1,39 +1,31 @@
 {
   "stock": {
     "ticker": "WDAY",
-    "price": 173.2,
-    "change": -4.4,
-    "change_pct": -2.48,
-    "open": 177.6,
-    "prev_close": 177.6,
-    "updated": "2026-12-02T12:01:21Z"
+    "price": 167.65,
+    "change": -8.5,
+    "change_pct": -4.83,
+    "open": 176.15,
+    "prev_close": 176.15,
+    "updated": "2026-12-03T16:07:28Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
       {
-        "date": "2026-12-02",
-        "day_name": "Wed",
-        "icon": "🌦",
-        "description": "Heavy Drizzle",
-        "high_c": 7,
-        "low_c": 3
-      },
-      {
         "date": "2026-12-03",
         "day_name": "Thu",
         "icon": "🌧",
         "description": "Light Rain",
-        "high_c": 7,
-        "low_c": 5
+        "high_c": 9,
+        "low_c": 6
       },
       {
         "date": "2026-12-04",
         "day_name": "Fri",
-        "icon": "🌦",
-        "description": "Light Drizzle",
-        "high_c": 7,
-        "low_c": 4
+        "icon": "🌫",
+        "description": "Fog",
+        "high_c": 8,
+        "low_c": 3
       },
       {
         "date": "2026-12-05",
@@ -41,21 +33,21 @@
         "icon": "☁",
         "description": "Overcast",
         "high_c": 8,
-        "low_c": 2
+        "low_c": 3
       },
       {
         "date": "2026-12-06",
         "day_name": "Sun",
         "icon": "🌦",
-        "description": "Light Drizzle",
+        "description": "Drizzle",
         "high_c": 7,
-        "low_c": 3
+        "low_c": 5
       },
       {
         "date": "2026-12-07",
         "day_name": "Mon",
-        "icon": "🌦",
-        "description": "Light Drizzle",
+        "icon": "🌧",
+        "description": "Light Rain",
         "high_c": 6,
         "low_c": 4
       },
@@ -63,11 +55,19 @@
         "date": "2026-12-08",
         "day_name": "Tue",
         "icon": "🌧",
-        "description": "Light Rain",
-        "high_c": 5,
-        "low_c": 3
+        "description": "Showers",
+        "high_c": 9,
+        "low_c": 5
+      },
+      {
+        "date": "2026-12-09",
+        "day_name": "Wed",
+        "icon": "🌦",
+        "description": "Drizzle",
+        "high_c": 9,
+        "low_c": 6
       }
     ]
   },
-  "generated_at": "2026-12-02T12:01:21Z"
+  "generated_at": "2026-12-03T16:07:28Z"
 }
