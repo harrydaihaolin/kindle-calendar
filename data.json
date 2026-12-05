@@ -6,32 +6,24 @@
     "change_pct": 1.74,
     "open": 170.55,
     "prev_close": 170.55,
-    "updated": "2026-12-04T21:42:47Z"
+    "updated": "2026-12-05T21:36:35Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
       {
-        "date": "2026-12-04",
-        "day_name": "Fri",
-        "icon": "🌫",
-        "description": "Fog",
-        "high_c": 7,
-        "low_c": 3
-      },
-      {
         "date": "2026-12-05",
         "day_name": "Sat",
         "icon": "☁",
         "description": "Overcast",
-        "high_c": 8,
-        "low_c": 4
+        "high_c": 9,
+        "low_c": 5
       },
       {
         "date": "2026-12-06",
         "day_name": "Sun",
-        "icon": "🌦",
-        "description": "Heavy Drizzle",
+        "icon": "🌧",
+        "description": "Light Rain",
         "high_c": 7,
         "low_c": 4
       },
@@ -39,7 +31,7 @@
         "date": "2026-12-07",
         "day_name": "Mon",
         "icon": "🌧",
-        "description": "Light Rain",
+        "description": "Rain",
         "high_c": 7,
         "low_c": 5
       },
@@ -47,8 +39,8 @@
         "date": "2026-12-08",
         "day_name": "Tue",
         "icon": "🌧",
-        "description": "Showers",
-        "high_c": 10,
+        "description": "Heavy Showers",
+        "high_c": 9,
         "low_c": 6
       },
       {
@@ -57,17 +49,25 @@
         "icon": "🌧",
         "description": "Rain",
         "high_c": 7,
-        "low_c": 4
+        "low_c": 5
       },
       {
         "date": "2026-12-10",
         "day_name": "Thu",
         "icon": "🌧",
         "description": "Showers",
-        "high_c": 10,
-        "low_c": 3
+        "high_c": 9,
+        "low_c": 2
+      },
+      {
+        "date": "2026-12-11",
+        "day_name": "Fri",
+        "icon": "☁",
+        "description": "Overcast",
+        "high_c": 5,
+        "low_c": 0
       }
     ]
   },
-  "generated_at": "2026-12-04T21:42:47Z"
+  "generated_at": "2026-12-05T21:36:35Z"
 }
