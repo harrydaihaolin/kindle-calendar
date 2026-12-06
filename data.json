@@ -6,49 +6,41 @@
     "change_pct": 1.74,
     "open": 170.55,
     "prev_close": 170.55,
-    "updated": "2026-12-05T21:36:35Z"
+    "updated": "2026-12-06T21:32:26Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
       {
-        "date": "2026-12-05",
-        "day_name": "Sat",
-        "icon": "☁",
-        "description": "Overcast",
-        "high_c": 9,
-        "low_c": 5
-      },
-      {
         "date": "2026-12-06",
         "day_name": "Sun",
-        "icon": "🌧",
-        "description": "Light Rain",
-        "high_c": 7,
-        "low_c": 4
+        "icon": "🌦",
+        "description": "Heavy Drizzle",
+        "high_c": 8,
+        "low_c": 2
       },
       {
         "date": "2026-12-07",
         "day_name": "Mon",
         "icon": "🌧",
         "description": "Rain",
-        "high_c": 7,
+        "high_c": 8,
         "low_c": 5
       },
       {
         "date": "2026-12-08",
         "day_name": "Tue",
         "icon": "🌧",
-        "description": "Heavy Showers",
-        "high_c": 9,
+        "description": "Showers",
+        "high_c": 11,
         "low_c": 6
       },
       {
         "date": "2026-12-09",
         "day_name": "Wed",
         "icon": "🌧",
-        "description": "Rain",
-        "high_c": 7,
+        "description": "Showers",
+        "high_c": 11,
         "low_c": 5
       },
       {
@@ -56,18 +48,26 @@
         "day_name": "Thu",
         "icon": "🌧",
         "description": "Showers",
-        "high_c": 9,
-        "low_c": 2
+        "high_c": 11,
+        "low_c": 4
       },
       {
         "date": "2026-12-11",
         "day_name": "Fri",
+        "icon": "🌦",
+        "description": "Light Drizzle",
+        "high_c": 5,
+        "low_c": 1
+      },
+      {
+        "date": "2026-12-12",
+        "day_name": "Sat",
         "icon": "☁",
         "description": "Overcast",
-        "high_c": 5,
+        "high_c": 4,
         "low_c": 0
       }
     ]
   },
-  "generated_at": "2026-12-05T21:36:35Z"
+  "generated_at": "2026-12-06T21:32:26Z"
 }
