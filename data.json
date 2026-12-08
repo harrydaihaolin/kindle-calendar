@@ -1,24 +1,16 @@
 {
   "stock": {
     "ticker": "WDAY",
-    "price": 173.52,
-    "change": 2.97,
-    "change_pct": 1.74,
-    "open": 170.55,
-    "prev_close": 170.55,
-    "updated": "2026-12-06T21:32:26Z"
+    "price": 171.19,
+    "change": -2.33,
+    "change_pct": -1.34,
+    "open": 173.52,
+    "prev_close": 173.52,
+    "updated": "2026-12-08T03:14:25Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
-      {
-        "date": "2026-12-06",
-        "day_name": "Sun",
-        "icon": "🌦",
-        "description": "Heavy Drizzle",
-        "high_c": 8,
-        "low_c": 2
-      },
       {
         "date": "2026-12-07",
         "day_name": "Mon",
@@ -31,43 +23,51 @@
         "date": "2026-12-08",
         "day_name": "Tue",
         "icon": "🌧",
-        "description": "Showers",
-        "high_c": 11,
+        "description": "Light Rain",
+        "high_c": 10,
         "low_c": 6
       },
       {
         "date": "2026-12-09",
         "day_name": "Wed",
         "icon": "🌧",
-        "description": "Showers",
-        "high_c": 11,
+        "description": "Rain",
+        "high_c": 8,
         "low_c": 5
       },
       {
         "date": "2026-12-10",
         "day_name": "Thu",
-        "icon": "🌧",
-        "description": "Showers",
+        "icon": "🌦",
+        "description": "Heavy Drizzle",
         "high_c": 11,
         "low_c": 4
       },
       {
         "date": "2026-12-11",
         "day_name": "Fri",
-        "icon": "🌦",
-        "description": "Light Drizzle",
-        "high_c": 5,
-        "low_c": 1
+        "icon": "☁",
+        "description": "Overcast",
+        "high_c": 6,
+        "low_c": 2
       },
       {
         "date": "2026-12-12",
         "day_name": "Sat",
-        "icon": "☁",
-        "description": "Overcast",
-        "high_c": 4,
-        "low_c": 0
+        "icon": "🌦",
+        "description": "Heavy Drizzle",
+        "high_c": 3,
+        "low_c": 1
+      },
+      {
+        "date": "2026-12-13",
+        "day_name": "Sun",
+        "icon": "🌧",
+        "description": "Light Rain",
+        "high_c": 5,
+        "low_c": 3
       }
     ]
   },
-  "generated_at": "2026-12-06T21:32:26Z"
+  "generated_at": "2026-12-08T03:14:25Z"
 }
