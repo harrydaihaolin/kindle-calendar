@@ -1,45 +1,37 @@
 {
   "stock": {
     "ticker": "WDAY",
-    "price": 171.19,
-    "change": -2.33,
-    "change_pct": -1.34,
-    "open": 173.52,
-    "prev_close": 173.52,
-    "updated": "2026-12-08T03:14:25Z"
+    "price": 176.4,
+    "change": 5.21,
+    "change_pct": 3.04,
+    "open": 171.19,
+    "prev_close": 171.19,
+    "updated": "2026-12-09T00:24:02Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
       {
-        "date": "2026-12-07",
-        "day_name": "Mon",
-        "icon": "🌧",
-        "description": "Rain",
-        "high_c": 8,
-        "low_c": 5
-      },
-      {
         "date": "2026-12-08",
         "day_name": "Tue",
         "icon": "🌧",
-        "description": "Light Rain",
+        "description": "Heavy Rain",
         "high_c": 10,
-        "low_c": 6
+        "low_c": 5
       },
       {
         "date": "2026-12-09",
         "day_name": "Wed",
         "icon": "🌧",
         "description": "Rain",
-        "high_c": 8,
+        "high_c": 10,
         "low_c": 5
       },
       {
         "date": "2026-12-10",
         "day_name": "Thu",
-        "icon": "🌦",
-        "description": "Heavy Drizzle",
+        "icon": "🌧",
+        "description": "Showers",
         "high_c": 11,
         "low_c": 4
       },
@@ -54,20 +46,28 @@
       {
         "date": "2026-12-12",
         "day_name": "Sat",
-        "icon": "🌦",
-        "description": "Heavy Drizzle",
-        "high_c": 3,
+        "icon": "🌨",
+        "description": "Light Snow",
+        "high_c": 4,
         "low_c": 1
       },
       {
         "date": "2026-12-13",
         "day_name": "Sun",
-        "icon": "🌧",
-        "description": "Light Rain",
-        "high_c": 5,
+        "icon": "🌨",
+        "description": "Light Snow",
+        "high_c": 4,
+        "low_c": 2
+      },
+      {
+        "date": "2026-12-14",
+        "day_name": "Mon",
+        "icon": "🌦",
+        "description": "Drizzle",
+        "high_c": 4,
         "low_c": 3
       }
     ]
   },
-  "generated_at": "2026-12-08T03:14:25Z"
+  "generated_at": "2026-12-09T00:24:02Z"
 }
