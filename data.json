@@ -6,26 +6,18 @@
     "change_pct": -1.42,
     "open": 166.35,
     "prev_close": 166.35,
-    "updated": "2026-12-12T06:48:48Z"
+    "updated": "2026-12-13T05:24:50Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
       {
-        "date": "2026-12-11",
-        "day_name": "Fri",
-        "icon": "☁",
-        "description": "Overcast",
-        "high_c": 6,
-        "low_c": 1
-      },
-      {
         "date": "2026-12-12",
         "day_name": "Sat",
         "icon": "🌧",
-        "description": "Rain",
+        "description": "Light Rain",
         "high_c": 5,
-        "low_c": 0
+        "low_c": 1
       },
       {
         "date": "2026-12-13",
@@ -33,30 +25,30 @@
         "icon": "🌨",
         "description": "Light Snow",
         "high_c": 7,
-        "low_c": 3
+        "low_c": 4
       },
       {
         "date": "2026-12-14",
         "day_name": "Mon",
         "icon": "🌧",
-        "description": "Showers",
-        "high_c": 9,
-        "low_c": 3
+        "description": "Rain",
+        "high_c": 10,
+        "low_c": 6
       },
       {
         "date": "2026-12-15",
         "day_name": "Tue",
-        "icon": "☁",
-        "description": "Overcast",
+        "icon": "🌦",
+        "description": "Light Drizzle",
         "high_c": 7,
-        "low_c": 2
+        "low_c": 3
       },
       {
         "date": "2026-12-16",
         "day_name": "Wed",
-        "icon": "☁",
-        "description": "Overcast",
-        "high_c": 6,
+        "icon": "🌧",
+        "description": "Light Rain",
+        "high_c": 7,
         "low_c": 2
       },
       {
@@ -64,10 +56,18 @@
         "day_name": "Thu",
         "icon": "🌦",
         "description": "Heavy Drizzle",
-        "high_c": 5,
-        "low_c": 3
+        "high_c": 6,
+        "low_c": 4
+      },
+      {
+        "date": "2026-12-18",
+        "day_name": "Fri",
+        "icon": "🌧",
+        "description": "Rain",
+        "high_c": 7,
+        "low_c": 4
       }
     ]
   },
-  "generated_at": "2026-12-12T06:48:48Z"
+  "generated_at": "2026-12-13T05:24:50Z"
 }
