@@ -1,12 +1,12 @@
 {
   "stock": {
     "ticker": "WDAY",
-    "price": 163.14,
-    "change": -0.85,
-    "change_pct": -0.52,
-    "open": 163.99,
-    "prev_close": 163.99,
-    "updated": "2026-12-15T11:01:14Z"
+    "price": 161.22,
+    "change": -1.92,
+    "change_pct": -1.18,
+    "open": 163.14,
+    "prev_close": 163.14,
+    "updated": "2026-12-16T06:49:21Z"
   },
   "weather": {
     "location": "Burnaby, BC",
@@ -17,7 +17,7 @@
         "icon": "🌦",
         "description": "Light Drizzle",
         "high_c": 7,
-        "low_c": 2
+        "low_c": 1
       },
       {
         "date": "2026-12-16",
@@ -25,49 +25,49 @@
         "icon": "🌧",
         "description": "Rain",
         "high_c": 6,
-        "low_c": 2
+        "low_c": 1
       },
       {
         "date": "2026-12-17",
         "day_name": "Thu",
         "icon": "🌧",
-        "description": "Light Rain",
-        "high_c": 6,
-        "low_c": 4
+        "description": "Rain",
+        "high_c": 8,
+        "low_c": 3
       },
       {
         "date": "2026-12-18",
         "day_name": "Fri",
-        "icon": "🌧",
-        "description": "Rain",
+        "icon": "🌨",
+        "description": "Light Snow",
         "high_c": 8,
-        "low_c": 5
+        "low_c": 3
       },
       {
         "date": "2026-12-19",
         "day_name": "Sat",
         "icon": "🌦",
         "description": "Drizzle",
-        "high_c": 7,
-        "low_c": 3
+        "high_c": 6,
+        "low_c": 2
       },
       {
         "date": "2026-12-20",
         "day_name": "Sun",
         "icon": "🌨",
-        "description": "Snow",
+        "description": "Light Snow",
         "high_c": 3,
-        "low_c": 2
+        "low_c": 0
       },
       {
         "date": "2026-12-21",
         "day_name": "Mon",
         "icon": "🌦",
-        "description": "Drizzle",
-        "high_c": 4,
+        "description": "Light Drizzle",
+        "high_c": 1,
         "low_c": -3
       }
     ]
   },
-  "generated_at": "2026-12-15T11:01:14Z"
+  "generated_at": "2026-12-16T06:49:21Z"
 }
