@@ -1,29 +1,21 @@
 {
   "stock": {
     "ticker": "WDAY",
-    "price": 164.01,
-    "change": 1.52,
-    "change_pct": 0.94,
-    "open": 162.49,
-    "prev_close": 162.49,
-    "updated": "2026-12-20T17:59:59Z"
+    "price": 165.43,
+    "change": 1.42,
+    "change_pct": 0.87,
+    "open": 164.01,
+    "prev_close": 164.01,
+    "updated": "2026-12-21T21:52:31Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
       {
-        "date": "2026-12-20",
-        "day_name": "Sun",
-        "icon": "🌨",
-        "description": "Heavy Snow",
-        "high_c": 5,
-        "low_c": 0
-      },
-      {
         "date": "2026-12-21",
         "day_name": "Mon",
-        "icon": "☁",
-        "description": "Overcast",
+        "icon": "🌨",
+        "description": "Heavy Snow",
         "high_c": 4,
         "low_c": 0
       },
@@ -32,16 +24,16 @@
         "day_name": "Tue",
         "icon": "☁",
         "description": "Overcast",
-        "high_c": 2,
-        "low_c": -1
+        "high_c": 4,
+        "low_c": 0
       },
       {
         "date": "2026-12-23",
         "day_name": "Wed",
-        "icon": "🌨",
-        "description": "Light Snow",
+        "icon": "🌧",
+        "description": "Rain",
         "high_c": 4,
-        "low_c": -1
+        "low_c": 0
       },
       {
         "date": "2026-12-24",
@@ -49,25 +41,33 @@
         "icon": "🌨",
         "description": "Light Snow",
         "high_c": 4,
-        "low_c": 2
+        "low_c": 3
       },
       {
         "date": "2026-12-25",
         "day_name": "Fri",
         "icon": "🌧",
-        "description": "Showers",
-        "high_c": 7,
-        "low_c": 2
+        "description": "Light Rain",
+        "high_c": 4,
+        "low_c": 3
       },
       {
         "date": "2026-12-26",
         "day_name": "Sat",
+        "icon": "☁",
+        "description": "Overcast",
+        "high_c": 7,
+        "low_c": 0
+      },
+      {
+        "date": "2026-12-27",
+        "day_name": "Sun",
         "icon": "🌦",
         "description": "Light Drizzle",
-        "high_c": 5,
+        "high_c": 4,
         "low_c": 1
       }
     ]
   },
-  "generated_at": "2026-12-20T17:59:59Z"
+  "generated_at": "2026-12-21T21:52:31Z"
 }
