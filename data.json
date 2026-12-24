@@ -1,24 +1,16 @@
 {
   "stock": {
     "ticker": "WDAY",
-    "price": 164.29,
-    "change": -1.01,
-    "change_pct": -0.61,
-    "open": 165.3,
-    "prev_close": 165.3,
-    "updated": "2026-12-23T19:43:40Z"
+    "price": 167.04,
+    "change": 4.27,
+    "change_pct": 2.62,
+    "open": 162.77,
+    "prev_close": 162.77,
+    "updated": "2026-12-24T19:42:12Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
-      {
-        "date": "2026-12-23",
-        "day_name": "Wed",
-        "icon": "🌧",
-        "description": "Rain",
-        "high_c": 6,
-        "low_c": 0
-      },
       {
         "date": "2026-12-24",
         "day_name": "Thu",
@@ -31,23 +23,23 @@
         "date": "2026-12-25",
         "day_name": "Fri",
         "icon": "🌧",
-        "description": "Showers",
+        "description": "Rain",
         "high_c": 6,
         "low_c": 2
       },
       {
         "date": "2026-12-26",
         "day_name": "Sat",
-        "icon": "🌦",
-        "description": "Heavy Drizzle",
-        "high_c": 5,
-        "low_c": 2
+        "icon": "🌨",
+        "description": "Light Snow",
+        "high_c": 6,
+        "low_c": 3
       },
       {
         "date": "2026-12-27",
         "day_name": "Sun",
-        "icon": "🌧",
-        "description": "Light Rain",
+        "icon": "🌦",
+        "description": "Heavy Drizzle",
         "high_c": 6,
         "low_c": 4
       },
@@ -56,8 +48,8 @@
         "day_name": "Mon",
         "icon": "☁",
         "description": "Overcast",
-        "high_c": 5,
-        "low_c": 2
+        "high_c": 6,
+        "low_c": 3
       },
       {
         "date": "2026-12-29",
@@ -66,8 +58,16 @@
         "description": "Light Drizzle",
         "high_c": 6,
         "low_c": 4
+      },
+      {
+        "date": "2026-12-30",
+        "day_name": "Wed",
+        "icon": "🌨",
+        "description": "Light Snow",
+        "high_c": 6,
+        "low_c": 3
       }
     ]
   },
-  "generated_at": "2026-12-23T19:43:40Z"
+  "generated_at": "2026-12-24T19:42:12Z"
 }
