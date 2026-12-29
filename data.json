@@ -1,73 +1,73 @@
 {
   "stock": {
     "ticker": "WDAY",
-    "price": 166.35,
-    "change": -0.69,
-    "change_pct": -0.41,
-    "open": 167.04,
-    "prev_close": 167.04,
-    "updated": "2026-12-28T23:33:17Z"
+    "price": 167.79,
+    "change": 1.44,
+    "change_pct": 0.87,
+    "open": 166.35,
+    "prev_close": 166.35,
+    "updated": "2026-12-29T20:59:06Z"
   },
   "weather": {
     "location": "Burnaby, BC",
     "days": [
       {
-        "date": "2026-12-28",
-        "day_name": "Mon",
-        "icon": "🌦",
-        "description": "Light Drizzle",
-        "high_c": 9,
-        "low_c": 4
-      },
-      {
         "date": "2026-12-29",
         "day_name": "Tue",
-        "icon": "🌧",
-        "description": "Light Rain",
-        "high_c": 9,
+        "icon": "🌦",
+        "description": "Drizzle",
+        "high_c": 10,
         "low_c": 6
       },
       {
         "date": "2026-12-30",
         "day_name": "Wed",
-        "icon": "🌧",
-        "description": "Showers",
+        "icon": "🌦",
+        "description": "Drizzle",
         "high_c": 9,
-        "low_c": 3
+        "low_c": 4
       },
       {
         "date": "2026-12-31",
         "day_name": "Thu",
-        "icon": "🌨",
-        "description": "Light Snow",
+        "icon": "🌧",
+        "description": "Rain",
         "high_c": 7,
-        "low_c": 2
+        "low_c": 3
       },
       {
         "date": "2027-01-01",
         "day_name": "Fri",
-        "icon": "☁",
-        "description": "Overcast",
-        "high_c": 4,
-        "low_c": 0
+        "icon": "🌦",
+        "description": "Light Drizzle",
+        "high_c": 6,
+        "low_c": 2
       },
       {
         "date": "2027-01-02",
         "day_name": "Sat",
         "icon": "🌨",
-        "description": "Snow",
+        "description": "Light Snow",
         "high_c": 3,
         "low_c": 1
       },
       {
         "date": "2027-01-03",
         "day_name": "Sun",
+        "icon": "🌦",
+        "description": "Light Drizzle",
+        "high_c": 4,
+        "low_c": 0
+      },
+      {
+        "date": "2027-01-04",
+        "day_name": "Mon",
         "icon": "🌨",
         "description": "Light Snow",
         "high_c": 6,
-        "low_c": 2
+        "low_c": 0
       }
     ]
   },
-  "generated_at": "2026-12-28T23:33:17Z"
+  "generated_at": "2026-12-29T20:59:06Z"
 }
